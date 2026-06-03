@@ -1,0 +1,14 @@
+```markdown
+# Tarea S4 — Análisis de selectores de mi test
+
+**Test analizado**: `tests/tarea-s3.spec.ts`
+**Sitio**: `playground.calidadsinhumo.com/login`
+**Fecha**: 2026-05-XX
+
+|#|Selector usado                                  |Tipo|Estabilidad|Por qué le doy esa nota|Propuesta más estable|
+|1| data-testid                                       |Atributo|5|Es el selector mas estable      |No Aplica      |
+|2| #password                                         |ID      |4|Es semantico                    |data-testid    |
+|3|input[type="password"][placeholder="Tu contraseña"]|Atributo|3|Es un atributo que puede cambiar|data-testid    |
+|4|                                                   |        | |                                |               |
+|5|                                                   |        | |                                |               |
+```
